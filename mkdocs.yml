@@ -1,0 +1,17 @@
+site_name: My Portfolio
+site_description: A portfolio showcasing my projects and skills.
+
+nav:
+  - Home: index.md
+  - About Me: about.md
+  - Skills: skills.md
+  - Projects:
+      - Project A: project.md
+      - Project B: project_b.md
+  - Publications: publications.md
+  - Certifications: certifications.md
+  - curriculum_vitae: cv.pdf
+
+  
+
+
